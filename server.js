@@ -16,7 +16,7 @@ connectdb()
 
 
 app.listen(process.env.port, () => {
-  console.log("server started port 3000");
+  console.log("server started port 3000 hey arunn");
 });
 
 
