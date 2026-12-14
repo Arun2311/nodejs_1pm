@@ -2,21 +2,29 @@ const express = require("express");
 require('dotenv').config();
 const connectdb = require("./config/db.config");
 // 
-const StudentRoutes = require("./routes/StudentRoutes");
+const RegisterRoutes = require("./routes/Register.Routes");
 
 
 const app = express();
 
+
+
 app.use(express.json());
-app.use("/students", StudentRoutes)
+app.use("/", RegisterRoutes)
  
 
 
 connectdb()
 
 
+
+
+
+
+
+
 app.listen(process.env.port, () => {
-  console.log("server started port 3000 hey arunn");
+  console.log("server started port",process.env.port);
 });
 
 

@@ -1,2 +1,3 @@
-node_modules
-.env
+/1pm_frontend/node_modules
+/1pm_mvc_node_js/node_modules
+
